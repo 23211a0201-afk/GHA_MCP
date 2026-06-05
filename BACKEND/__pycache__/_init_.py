@@ -1,0 +1,1 @@
+New-Item MCP_SERVER\__init__.py -ItemType File
